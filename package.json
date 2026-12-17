@@ -1,0 +1,26 @@
+{
+  "name": "soundplot",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node pack.mjs",
+    "test": "node test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@astryxdesign/cli": "^0.7.27",
+    "@astryxdesign/core": "^0.7.27",
+    "@astryxdesign/theme-neutral": "^0.7.27",
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@lucasmarkes/hairline": "^0.5.1",
+    "@stylexjs/stylex": "^0.19.2",
+    "lucide": "^1.93.0",
+    "playwright": "^1.66.0",
+    "vite": "^8.4.4"
+  }
+}
