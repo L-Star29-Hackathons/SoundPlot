@@ -11,6 +11,20 @@ p.setDefaultTimeout(3500)
 p.on('pageerror',e=>console.log(e.message))
 await p.goto(new URL('./SoundPlot.html',import.meta.url).href)
 await p.waitForTimeout(650)
+for(const colorScheme of ['dark','light']){
+  await p.emulateMedia({colorScheme})
+  for(const menu of await p.locator('select').all()){
+    const styles=await menu.evaluate(el=>[el,...el.options].map(item=>{
+      const s=getComputedStyle(item)
+      return [s.colorScheme,s.color,s.backgroundColor]
+    }))
+    for(const [scheme,ink,paper] of styles){
+      assert.match(scheme,/light/)
+      assert.equal(ink,'rgb(20, 47, 48)')
+      assert.equal(paper,'rgb(254, 255, 254)')
+    }
+  }
+}
 await p.screenshot({path:'desktop.png'})
 console.log((await new AxeBuilder({page:p}).analyze()).violations.map(v=>[v.id,v.nodes[0].html.slice(0,120)]))
 const click=name=>p.getByRole('button',{name,exact:true}).click()

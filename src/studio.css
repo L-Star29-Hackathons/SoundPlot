@@ -36,6 +36,8 @@ article p,footer{color:var(--muted);font-weight:550}
 .picker{gap:.8rem;overflow-wrap:anywhere;max-width:45%}
 .picker svg:first-child{color:var(--teal)}
 article select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+/* Match native popup menus to the light studio even when the OS prefers dark controls. */
+article select,article select option{color-scheme:only light;color:var(--ink);background-color:var(--paper)}
 .desk,.task{border:1px solid var(--rule);border-radius:1.3rem;background:var(--paper);overflow:clip}
 .desk{display:grid;grid-template-columns:minmax(0,1fr) 28%}
 .plot,aside{padding:1.85rem 2rem 1.5rem;min-width:0;overflow-wrap:anywhere}
