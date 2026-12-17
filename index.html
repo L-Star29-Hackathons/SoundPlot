@@ -1,4 +1,14 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore graphs using audio, speech and keyboard navigation."><title>SoundPlot | Explore graphs by ear</title></head>
-<body><noscript>Enable JavaScript to explore data by keyboard and sound.</noscript><section id="root"></section><script type="module" src="/src/pages/shell-top-nav.tsx"></script></body></html>
-
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore graphs using audio, speech and keyboard navigation.">
+  <title>SoundPlot | Explore graphs by ear</title>
+</head>
+<body>
+  <section id="root"><a href="./SoundPlot.html">Open SoundPlot</a></section>
+  <!-- Static hosts serve the standalone build. Vite replaces this redirect during development and builds. -->
+  <script id="static-entry">location.replace('./SoundPlot.html' + location.search + location.hash)</script>
+</body>
+</html>

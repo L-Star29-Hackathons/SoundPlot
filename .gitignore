@@ -3,3 +3,6 @@ dist/
 .env*
 *.log
 
+
+/desktop.png
+/mobile.png
